@@ -6,8 +6,13 @@ Project Logs for HallFieldMeter/
 Project Outputs for HallFieldMeter/
 History/
 __Previews/
+toFix/
+Montage/
 inputs/
 Outputs/
 *.step
 *.DXF
 *.pdf
+*.xlsx
+*.xls
+*.jpg
